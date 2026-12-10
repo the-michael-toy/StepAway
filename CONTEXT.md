@@ -97,7 +97,9 @@ xcodebuild -project StepAway.xcodeproj -scheme StepAway -configuration Release b
 cp -R ~/Library/Developer/Xcode/DerivedData/StepAway-*/Build/Products/Release/StepAway.app /Applications/
 ```
 
-## Releasing
+## Release process (reference only — not actively used)
+
+The mechanics of cutting a release are documented here for reference. Anyone who wants to run StepAway clones the repo and builds it.
 
 1. **Update version** in two places:
    - `StepAway/Info.plist`:
@@ -120,7 +122,7 @@ cp -R ~/Library/Developer/Xcode/DerivedData/StepAway-*/Build/Products/Release/St
    ```bash
    ./build-dmg.sh
    ```
-   This creates `build/StepAway-X.XX.dmg`
+   This creates `build/StepAway-X.XX.dmg`. The DMG is ad-hoc signed — runnable locally but Gatekeeper-blocked on other Macs without right-click → Open. Proper distribution would require a paid Apple Developer Program membership and notarization.
 
 5. **Create GitHub release**:
    ```bash

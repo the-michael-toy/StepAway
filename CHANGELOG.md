@@ -1,5 +1,9 @@
 # Changelog
 
+## Version 1.24
+
+- New app icon: a person walking out of a sunlit doorway, away from the desk
+
 ## Version 1.23
 
 - Replaced "Reset Timer" menu item with separate **Stop** and **Restart** menu items for clearer control
